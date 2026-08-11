@@ -1,0 +1,6 @@
+{
+  "name": "KidneyRisk CKD Predictor & Assessment",
+  "description": "Clinical Chronic Kidney Disease (CKD) risk evaluation, eGFR CKD-EPI calculator, KDIGO staging, factor analysis, and personalized evidence-based recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
